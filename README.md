@@ -660,3 +660,7 @@ insight but also creative inspiration. Let’s use these findings to
 encourage the writing of lyrics that uplift, empower, and connect —
 fostering a more positive and harmonious musical landscape for the
 generations yet to come.
+
+-----------------------------------------------------------------------
+Techniques & Tools Used:
+R, RStudio, Latent Dirichlet Allocation (LDA), Unsupervised Clustering (Hierarchical with Ward.D Linkage), Data Preparation (Cleaning, Stemming, Standardization, Normalization), Advanced Visualization (Bar Plots, Facet Wraps, Word Clouds), Text Mining (Tokenization, Document-Term Matrix, Term Frequency-Inverse Document Frequency), Sentiment Analysis (Bing, AFINN Lexicons)
